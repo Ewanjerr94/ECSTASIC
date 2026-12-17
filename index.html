@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ECSTASIC</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header>
+        <p class="eyebrow">ECSTASIC</p>
+        <h1>Neon Drift</h1>
+        <p class="instructions">Dodge the falling sparks</p>
+      </header>
+
+      <section class="game-wrap" aria-label="Neon Drift game">
+        <canvas id="game" width="900" height="600"></canvas>
+        <div id="overlay" class="overlay">
+          <p id="overlayTitle">Ready?</p>
+          <p id="overlayScore"></p>
+          <button id="startButton" type="button">Start game</button>
+        </div>
+      </section>
+
+      <div class="stats" aria-live="polite">
+        <span>Score <strong id="score">0</strong></span>
+        <span>Best <strong id="best">0</strong></span>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
